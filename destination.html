@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>blo.nepal.mountains</title>
+  <!-- style sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<style>
+  body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  padding: 40px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #222;
+  letter-spacing: 2px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.country-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.country-card:hover {
+  transform: scale(1.02);
+}
+
+.country-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.country-name {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 10px 0;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+</style>
+<body>
+  <!-- navbar -->
+  <header>
+    <div class="navbar">
+      <h1>✈️ Travel network</h1>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="destination.html">DESTINATION</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="">CONTACT</a></li>
+        <li><a href="">GALLERY</a></li>
+      </ul>
+    </div>
+  </header>
+<section>
+  <h1 class="section-title">AMERICAS</h1>
+
+  <div class="grid-container">
+
+    <div class="country-card">
+      <a href="argentina.html"><img src="https://tse4.mm.bing.net/th/id/OIP.P9JzKyfUkiL4MhmqA5xIOgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Argentina"></a>
+      <div class="country-name">ARGENTINA</div>
+    </div>
+
+    <div class="country-card">
+      <a href="belize.html"><img src="https://tse4.mm.bing.net/th/id/OIP.eRWhRVgkvRE4DkZ_2MT9UAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Belize"></a>
+      <div class="country-name">BELIZE</div>
+    </div>
+
+    <div class="country-card">
+      <a href=""><img src="https://tse3.mm.bing.net/th/id/OIP.mXqfnw2YwTheRRdW-AOvXQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Brazil"></a>
+      <div class="country-name">BRAZIL</div>
+    </div>
+
+    <div class="country-card">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.bzpnqQYt3o6qbo7SvC8g5gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chile">
+      <div class="country-name">CHILE</div>
+    </div>
+
+    <div class="country-card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.BjJBuHyy04iVwp1Hlq9exgHaEo?w=2560&h=1600&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Colombia">
+      <div class="country-name">COLOMBIA</div>
+    </div>
+
+    <div class="country-card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.IhR2CHlJyb6h3GKCwIrWDQHaEI?rs=1&pid=ImgDetMain&o=7&rm=3" alt="El Salvador">
+      <div class="country-name">EL SALVADOR</div>
+    </div>
+
+  </div>
+</section>

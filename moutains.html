@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wanderer's Journal</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Cedarville+Cursive&family=Dancing+Script:wght@400..700&family=Mozilla+Headline:wght@200..700&family=Pacifico&family=Playwrite+AU+QLD:wght@100..400&family=Playwrite+CA:wght@100..400&family=Playwrite+HU:wght@100..400&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+
+</head>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  
+  background: #f4f4f4;
+  color: #333;
+}
+.banner {
+  position: relative;
+  color: aliceblue;
+
+}
+.banner video {
+  position: fixed;
+  z-index: -1;
+  opacity: 80%;
+}
+.banner img {
+  width: 100%;
+  opacity: 70%;
+}
+
+header .hero {
+  background: url('https://cdn.pixabay.com/video/2024/09/18/232069_tiny.mp4') no-repeat center center/cover;
+  color: rgb(21, 3, 3);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  
+  margin-bottom: 5px;
+}
+
+.navbar {
+  background: #333;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: "Bitcount Grid Double", system-ui;;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 280px;
+  padding: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.blog .post {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #333;
+}
+
+.tips ul {
+  list-style-type: disc;
+  padding-left: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  background: #333;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff;
+  color: #222;
+}
+
+/* Section Styling */
+.mountain-gallery {
+  padding: 80px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 36px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* Grid Layout */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  
+  width: 100%;
+}
+
+.gallery-item {
+  background-color: #f9fbff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.caption {
+  padding: 15px;
+  font-size: 16px;
+  color: #0077b6;
+  font-weight: 500;
+  background-color: #e0f4ff;
+}
+
+</style>
+<body>
+  <header>
+    <div class="navbar">
+      <h1>✈️ Travel network</h1>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="destination.html">DESTINATION</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+      </ul>
+    </div>
+  </header>
+   <section class="mountain-gallery">
+    <div class="container">
+      <h2 class="section-title">🏞️ Mountain Escapes</h2>
+      <p class="section-subtitle">Capture the calm, power, and beauty of the world’s great peaks.</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.m81l14FznY7rYcy_IyZ-4gHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Alps">
+          <p class="caption">The Alps - Switzerland</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.B-SORMzXj6lJ2wT5Pi1E4QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Andes">
+          <p class="caption">Andes - Argentina</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://artlist-content-images.imgix.net/jpg/f4606fc6-8d52-4776-a8b3-9b4bf5f877ad-gradedThumbnail_w800px_324aa5ef-366d-450e-8d03-534d6f9d8f93_1754898690139.jpeg" alt="Everest">
+          <p class="caption">Mount Everest - Nepal</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.NR_xmK4mX_8bUwBr8H3UxQHaFX?w=1920&h=1390&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Rockies">
+          <p class="caption">Rocky Mountains - Canada</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.7QeSLZdJRONRtcqq-VwWDAHaE3?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Patagonia">
+          <p class="caption">Patagonia - Chile</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://wallpaperaccess.com/full/118118.jpg" alt="Japan Mountains">
+          <p class="caption">Mount Fuji - Japan</p>
+        </div>
+        <!-- Add more images with captions as needed -->
+      </div>
+    </div>
+  </section>
+   <section class="mountain-gallery">
+    <div class="container">
+     
+      
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.m81l14FznY7rYcy_IyZ-4gHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Alps">
+          <p class="caption">The Alps - Switzerland</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.B-SORMzXj6lJ2wT5Pi1E4QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Andes">
+          <p class="caption">Andes - Argentina</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://artlist-content-images.imgix.net/jpg/f4606fc6-8d52-4776-a8b3-9b4bf5f877ad-gradedThumbnail_w800px_324aa5ef-366d-450e-8d03-534d6f9d8f93_1754898690139.jpeg" alt="Everest">
+          <p class="caption">Mount Everest - Nepal</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.NR_xmK4mX_8bUwBr8H3UxQHaFX?w=1920&h=1390&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Rockies">
+          <p class="caption">Rocky Mountains - Canada</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.7QeSLZdJRONRtcqq-VwWDAHaE3?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Patagonia">
+          <p class="caption">Patagonia - Chile</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://wallpaperaccess.com/full/118118.jpg" alt="Japan Mountains">
+          <p class="caption">Mount Fuji - Japan</p>
+        </div>
+        <!-- Add more images with captions as needed -->
+      </div>
+    </div>
+  </section>
+  </body>

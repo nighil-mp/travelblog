@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>blo.nepal.mountains</title>
+  <!-- style sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<style>
+  body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  padding: 40px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #222;
+  letter-spacing: 2px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.country-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.country-card:hover {
+  transform: scale(1.02);
+}
+
+.country-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.country-name {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 10px 0;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f0f8ff;
+  color: #222;
+}
+
+/* Section Styling */
+.gallery-section {
+  padding: 60px 20px;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.gallery-title {
+  font-size: 36px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.gallery-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Grid Styling */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+</style>
+<body>
+  <!-- navbar -->
+  <header>
+    <div class="navbar">
+      <h1>✈️ Travel network</h1>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="destination.html">DESTINATION</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+      </ul>
+    </div>
+  </header>
+<body>
+
+  <section class="gallery-section">
+    <div class="container">
+      <h1 class="gallery-title">🌍 Explore Our Travel Gallery</h1>
+      <p class="gallery-subtitle">Memories from beautiful places around the world</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="https://tse4.mm.bing.net/th/id/OIP.P9JzKyfUkiL4MhmqA5xIOgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Argentina"></div>
+        <div class="gallery-item"><img src="https://tse4.mm.bing.net/th/id/OIP.eRWhRVgkvRE4DkZ_2MT9UAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Belize"></div>
+        <div class="gallery-item"><img src="https://tse3.mm.bing.net/th/id/OIP.mXqfnw2YwTheRRdW-AOvXQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Brazil"></div>
+        <div class="gallery-item"><img src="https://tse3.mm.bing.net/th/id/OIP.bzpnqQYt3o6qbo7SvC8g5gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chile"></div>
+        <div class="gallery-item"><img src="https://th.bing.com/th/id/OIP.yvIYT77MUySwUA2sFhgmsQHaFA?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Peru"></div>
+        <div class="gallery-item"><img src="https://tse2.mm.bing.net/th/id/OIP.BjJBuHyy04iVwp1Hlq9exgHaEo?w=2560&h=1600&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Colombia"></div>
+        <div class="gallery-item"><img src="https://th.bing.com/th/id/OIP.NYvs8Q2bVzEi454tcXJGEAHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mexico"></div>
+        <div class="gallery-item"><img src="https://www.planetware.com/photos-large/GUA/guatemala-tikal-ruins.jpg" alt="Guatemala"></div>
+        <div class="gallery-item"><img src="https://tse1.mm.bing.net/th/id/OIP.IhR2CHlJyb6h3GKCwIrWDQHaEI?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bolivia"></div>
+        <div class="gallery-item"><img src="https://tse4.mm.bing.net/th/id/OIP.E-rj-UeJmjs-iQ_6wwbzuAHaDc?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Brazil"></div>
+        <div class="gallery-item"><img src="https://tse4.mm.bing.net/th/id/OIP.eRWhRVgkvRE4DkZ_2MT9UAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Belize"></div>
+        <div class="gallery-item"><img src="https://www.planetware.com/photos-large/GUA/guatemala-tikal-ruins.jpg" alt="Guatemala"></div>
+        <div class="gallery-item"><img src="https://tse2.mm.bing.net/th/id/OIP.BjJBuHyy04iVwp1Hlq9exgHaEo?w=2560&h=1600&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Colombia"></div>
+        <div class="gallery-item"><img src="https://tse4.mm.bing.net/th/id/OIP.P9JzKyfUkiL4MhmqA5xIOgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Argentina"></div>
+        <div class="gallery-item"><img src="https://th.bing.com/th/id/OIP.NYvs8Q2bVzEi454tcXJGEAHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mexico"></div>
+        <div class="gallery-item"><img src="https://tse3.mm.bing.net/th/id/OIP.mXqfnw2YwTheRRdW-AOvXQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Brazil"></div>
+        
+        <!-- Add more items as needed -->
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
